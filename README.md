@@ -1,4 +1,7 @@
 # Dog Doorbell
 
-Description!
-Faraday Demo!
+Welcome to my Dog Doorbell project
+
+# How-to
+
+Download the ntfy app on your cell https://ntfy.sh/
